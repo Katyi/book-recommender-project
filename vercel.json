@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "gradio-dashboard.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "gradio-dashboard.py"
+    }
+  ]
+}
